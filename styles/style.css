@@ -1,0 +1,292 @@
+header { 
+  padding: 77px 24px 90px 24px; 
+  display: flex; 
+  justify-content: space-between; /* разносит дочерние элементы по краям (лево/право) */
+  align-items: center; /* выравнивает дочерние элементы по вертикали по центру */
+} 
+
+.header__menu {
+  margin-left: 26.52px; 
+}
+.header__logo { 
+  display: block; 
+  width: 140px; 
+  margin-left: 38px; 
+  margin-top: 13px; 
+  margin-right: 183px; 
+} 
+.header__logo-image { 
+  width: 100%; 
+} 
+.header__link { /* стиль для ссылок в шапке */
+  font-size: 18px; 
+  line-height: 21.13px; 
+  text-underline-offset: 3px; 
+} 
+.header__links-list-item { /* пункт списка ссылок в шапке */
+  list-style-type: circle; 
+  margin-top: 16px; 
+} 
+.header__links-list { /* сам список ссылок  */
+  display: flex; 
+  flex-direction: row; 
+  gap: 33px; 
+  align-items: center; /* выравнивание по вертикали */
+} 
+.header__links-list-item_no-bullit { /* вариант элемента списка без маркера */
+  text-decoration: none; /* убирает подчеркивание текста (если было) */
+  list-style-type: none; /* убирает маркер списка */
+} 
+.address { /* общий стиль для блоков адреса/контактов */
+  font-size: 18px; 
+  line-height: 24.3px; 
+  text-underline-offset: 3.5px; 
+}
+.header__address { /* конкретный блок address в шапке */
+  font-style: normal; 
+  margin-top: 19px; 
+  margin-right: 54px; 
+  margin-bottom: 4px; 
+  width:210px ; 
+} 
+.cover { /* секция обложки  */
+  min-height: 757px; 
+  background-image: url(../images/cover.jpg); 
+  background-position: center; 
+  background-size: cover; 
+  margin-bottom: 179px; 
+  position: relative; /* позиционирование для вложенных абсолютных элементов  */
+  padding-top: 165px; 
+} 
+.overlay { /* универсальный полупрозрачный слой (оверлей) */
+  background-color: rgb(0 0 0 / 0.6); 
+  height: 100%; /* высота равна высоте родителя */
+  width: 100%; 
+  position: absolute; 
+  top: 0; /* верхний край в родительском 0 */
+  left: 0; 
+} 
+.cover__title { /* главный заголовок на обложке */
+  display: flex; 
+  color: white; 
+  font-size: 100px; 
+  text-transform: uppercase; 
+  flex-direction: column; 
+  width: 100%; 
+  position: relative; 
+  z-index: 3; 
+  letter-spacing: 30px; /* расстояние между буквами */
+} 
+.letter-spacing-extended { /* класс для ещё большего расстояния между буквами */
+  letter-spacing: 60px; 
+} 
+.remove-spacing { /* класс для сброса расширенного межбуквенного расстояния */
+  letter-spacing: initial; 
+} 
+.aligned-text { /* выравнивание части заголовка влево */
+  margin-left: 48px; 
+  display: flex; 
+  justify-content: flex-start; 
+} 
+.aligned-text_center { /* центральная строка заголовка */
+  display: flex; 
+  justify-content: center; /* центрирует содержимое по горизонтали */
+  margin-top: 10px; 
+} 
+.aligned-text_right { /* правая часть заголовка */
+  margin-top: 2px; 
+  display: flex; 
+  justify-content: flex-end; 
+  margin-right: 50px; 
+} 
+.cover__description { /* блок с подписью и кнопкой на обложке */
+  margin-top: 127px; 
+  display: flex; 
+  gap: 79px; 
+  justify-content: center; 
+} 
+.cover__description-text { /* текстовое описание на обложке */
+  display: flex; 
+  font-weight: normal; 
+  text-transform: uppercase; 
+  word-spacing: 17.7px; /* расстояние между словами  */
+  font-size: 22px; 
+  line-height: 28px; 
+  color: white; 
+  justify-content: center; 
+  align-items: center; /* центрирование по вертикали внутри блока */
+  margin-left: 78px;
+  margin-bottom: 51px; 
+  position: relative; 
+  z-index: 4; /* ставит текст выше overlay и над заголовком (если нужно) */
+} 
+.bet-button { /* стиль кнопки "сделать ставку" */
+  text-transform: uppercase; 
+  background-color: transparent; 
+  background-repeat: no-repeat; /* фон не повторяется (на случай изображения) */
+  border: 1px solid white; /* рамка*/
+  font-size: 22px; 
+  padding: 12px 32px 11px 31px; 
+  margin-right: 50px; 
+  margin-bottom: 51px; 
+  cursor: pointer; /* курсор руки при наведении */
+  color: white; 
+  position: relative; /* относительное позиционирование */
+  z-index: 4; /* кнопка поверх overlay */
+  outline: none; /* отключает контур при фокусе  */
+  font-family: Raleway, sans-serif; 
+  font-weight: normal; 
+} 
+.lots__heading { /* заголовок секции "лоты" */
+  text-transform: uppercase; 
+  font-size: 40px; 
+  margin-left: 40px; 
+  margin-bottom: 27px; 
+} 
+.card_type_film { /* карточка типа "фильм" — фон картинки */
+  background-image: url(../images/card-lot-01.jpg); 
+} 
+.card_type_book { /* карточка типа "книга" — фон картинки */
+  background-image: url(../images/card-lot-02.jpg); 
+} 
+.card_type_picture { /* карточка типа "картина" — фон картинки */
+  background-image: url(../images/card-lot-03.jpg); 
+} 
+.lots { /* общий контейнер для раздела лотов */
+  margin-left: 22px;
+  margin-right: 24px; 
+} 
+.lots__card-list { /* список карточек (ul) */
+  display: flex; 
+  flex-wrap: wrap; /* карточки переносятся на следующую строку при нехватке места */
+  justify-content: space-between; /* распределяет карточки с равными промежутками */
+} 
+.card-link { /* обёртка карточки — ссылка */
+  display: block; 
+  text-decoration: none; /* убирает подчёркивание у ссылки */
+  position: relative; /* относительное позиционирование  */
+} 
+.card__title { /* заголовок внутри карточки */
+  text-transform: uppercase; 
+  text-decoration: underline; 
+  font-size: 22px; 
+  line-height: 26.4px; 
+  color: white; 
+  max-width: 334px; 
+  text-align: left; 
+  position: relative; /* относительное позиционирование */
+  z-index: 2; 
+  text-underline-offset: 3.3px; /* смещение линии подчеркивания */
+} 
+.card__text { /* основной текст внутри карточки */
+  font-size: 20px; 
+  line-height: 24px;
+  color: white; 
+  max-width: 334px; 
+  text-align: left; 
+  position: relative; 
+  z-index: 2; 
+} 
+.lots__card-list-item { /* элемент списка (li) для каждой карточки */
+  list-style-type: none; /* убирает стандартные маркеры списка */
+  margin-bottom: 30px; /* отступ снизу между карточками по вертикали */
+  
+} 
+.card { /* общая карточка лота */
+  position: relative; 
+  padding: 51px 40px 48px 40px; 
+  display: flex; 
+  flex-direction: column; /* элементы внутри располагаются колонкой  */
+  align-items: flex-end; 
+  justify-content: space-between; 
+  min-height: 563px; 
+  width: 334px; 
+  background-position: center; 
+  background-size: cover; 
+} 
+.lots__look-more-link { /* ссылка "посмотреть больше" */
+  font-size: 20px; 
+  line-height: 23.48px; 
+  text-decoration: underline; 
+  text-underline-offset: 4.2px; /* смещение подчеркивания */
+  margin-left: 40px; 
+} 
+.about { /* секция "об аукционе" */
+  padding: 171px 24px 0px 24px; 
+} 
+.about__column { /* колонная сетка внутри about */
+  display: grid; 
+  grid-template-columns: 336px 1fr; 
+  gap: 10px 21px; 
+} 
+.about__logo { /* круглый блок для логотипа в about */
+  width: 240px; 
+  height: 240px; 
+  background-color: black; 
+  border-radius: 50%; /* делает блок круглым */
+  display: flex; 
+  justify-content: center; 
+  align-items: center; /* центр по вертикали */
+  margin-left: 46px; 
+  margin-top: 12px; 
+} 
+.about__logo-image { /* размер картинки внутри круглого логотипа */
+  width: 148px; 
+  height: 114px; 
+} 
+.about__title { /* заголовок раздела about */
+  display: flex; 
+  align-items: center; 
+  font-size: 40px; 
+  text-transform: uppercase; 
+  margin-top: 24px; 
+} 
+.about__text { /* текстовая колонка about */
+  grid-column: 2/3; 
+  display: flex; 
+  flex-direction: column; /* элементы располагаются столбцом */
+  gap: 25px; 
+  font-size: 20px; 
+  line-height: 24px; 
+} 
+footer { /* подвал сайта */
+  padding: 177px 48px 88px 50px; 
+  display: flex; 
+  justify-content: space-between; /* распределяет содержимое по краям */
+} /* конец footer */
+.footer__social-list { /* список социконок в футере */
+  display: flex; 
+  flex-direction: row; 
+  justify-content: flex-end; 
+  gap: 48px; 
+} 
+.footer__social-link { /* элемент списка соцсетей */
+  list-style-type: none; /* убирает маркер списка */
+} 
+.footer__social-icon { /* размер иконок соцсетей */
+  width: 48px; 
+  height: 48px; 
+} 
+.footer__menu { /* меню в футере */
+  text-align: center; 
+  margin-left: 40px; 
+} 
+.footer__menu-list-item { /* элемент списка меню футера */
+  list-style-type: none; 
+  font-size: 18px; 
+  text-decoration: underline; 
+  text-underline-offset: 4.2px; 
+} 
+.footer__address { /* адрес в футере */
+  font-size: 18px; 
+  text-underline-offset: 4.2px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 3px; 
+  font-style: normal; 
+  width:210px; 
+} 
+.footer__menu-link_active { /* активный пункт меню футера */
+  text-decoration: none; /* убирает подчёркивание у активного пункта */
+  list-style-type: none; /* убирает маркер (если применимо) */
+} 

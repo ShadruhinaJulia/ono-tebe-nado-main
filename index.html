@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <!-- Кодировка, адаптивность, подключение шрифтов и CSS -->
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Название вкладки -->
+  <title>Оно тебе надо — аукцион вещей, в которые никто не верил</title>
+
+  <!-- Подключение шрифтов и общих стилей -->
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+
+  
+  <header>
+
+    <!-- Главное меню (навигация) -->
+    <nav class="header__menu">
+      <ul class="header__links-list">
+        <!-- Элемент без маркера -->
+        <li class="header__links-list-item header__links-list-item_no-bullit">
+          <a class="header__link">главная</a>
+        </li>
+
+        <!-- Ссылки с якорями на разные секции -->
+        <li class="header__links-list-item">
+          <a class="header__link" href="#2">посмотреть лоты</a>
+        </li>
+        <li class="header__links-list-item">
+          <a class="header__link" href="#3">об аукционе</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Логотип в шапке -->
+    <a class="header__logo">
+      <img class="header__logo-image" src="./images/logo-black.svg" alt="Логотип проекта">
+    </a>
+
+    <!-- Контакты  -->
+    <div class="address">
+      <address class="header__address">
+        <a class="header__address" href="tel:+99995555555">+9 999 555 5555</a><br>
+        <a class="header__address" href="mailto:mail@example.com">info@sobaka.ge</a>
+        <p>наб. Принсенграхт 263-265, Амстердам</p>
+      </address>
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- Большой фон, заголовок из трёх строк, поверх лежит overlay -->
+    <section class="cover">
+
+      <!-- Заголовок с индивидуальной разметкой каждой строки -->
+      <h1 class="cover__title">
+        <span class="aligned-text">о <span class="letter-spacing-extended">но</span></span>
+        <span class="aligned-text_center">те <span class="letter-spacing-extended"> бе</span></span>
+        <span class="aligned-text_right"><span class="letter-spacing-extended">н</span>ад<span class="remove-spacing">о</span></span>
+      </h1>
+
+      <!-- Подзаголовок + кнопка -->
+      <div class="cover__description">
+        <p class="cover__description-text">аукцион вещей, в которые никто не верил</p>
+        <button class="bet-button" type="button">сделать ставку</button>
+      </div>
+
+      <!-- слой для контраста текста -->
+      <div class="overlay"></div>
+
+    </section>
+
+    <!-- карточки лотов -->
+    <section class="lots">
+      <h2 class="lots__heading">лоты</h2>
+
+      <!-- Список карточек -->
+      <ul class="lots__card-list">
+
+        <!-- Карточка №1 — каждая завернута в <a>, внутри <article> -->
+        <!-- overlay вынесен за пределы article, затемняет фон карточки -->
+        <li class="lots__card-list-item">
+          <a class="card-link" href="#4">
+            <article class="card card_type_film">
+              <h3 class="card__title">фильм режиссёра, который бросил киношколу</h3>
+              <p class="card__text">Не просто бросил ... Пол Томас Андерсон?</p>
+            </article>
+            <div class="overlay"></div>
+          </a>
+        </li>
+
+        <!-- Карточка №2 -->
+        <li class="lots__card-list-item">
+          <a class="card-link" href="#4">
+            <article class="card card_type_book">
+              <h3 class="card__title">книга, где описан один скучный день...</h3>
+              <p class="card__text">Объёмом почти в тысячу страниц ... «Улисса» Джеймса Джойса?</p>
+            </article>
+            <div class="overlay"></div>
+          </a>
+        </li>
+
+        <!-- Карточка №3 -->
+        <li class="lots__card-list-item">
+          <a class="card-link" href="#4">
+            <article class="card card_type_picture">
+              <h3 class="card__title">картина, которую повторит даже 5-летний...</h3>
+              <p class="card__text">Ну действительно ... Кандинского?</p>
+            </article>
+            <div class="overlay"></div>
+          </a>
+        </li>
+
+      </ul>
+
+      <!-- Ссылка на большее количество лотов -->
+      <a class="lots__look-more-link" href="#5">посмотреть больше</a>
+
+    </section>
+
+    
+    <section class="about">
+
+      <!-- Две колонки -->
+      <article class="about__column">
+
+        <!-- Логотип в круге -->
+        <div class="about__logo">
+          <img class="about__logo-image" src="./images/logo-white.svg" alt="logo">
+        </div>
+
+        <!-- Заголовок секции -->
+        <h2 class="about__title">об аукционе</h2>
+
+        <!-- Основной текст о проекте -->
+        <div class="about__text">
+          <p>Здесь вы не встретите...</p>
+          <p>Слишком сложные или, наоборот, слишком простые...</p>
+        </div>
+
+      </article>
+
+    </section>
+
+  </main>
+
+  
+  <footer>
+
+    <!-- адрес  -->
+    <div class="address">
+      <address class="footer__address">
+        <a href="tel:+70000000">+9 999 555 5555</a>
+        <a href="mailto:mail@example.com">info@sobaka.ge</a>
+        <p>наб. Принсенграхт 263-265, Амстердам</p>
+      </address>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="footer__menu">
+      <ul class="footer__menu-list">
+        <li class="footer__menu-list-item footer__menu-link_active">
+          <a class="footer__menu-link ">главная</a>
+        </li>
+        <li class="footer__menu-list-item">
+          <a class="footer__menu-link" href="#">посмотреть лоты</a>
+        </li>
+        <li class="footer__menu-list-item">
+          <a class="footer__menu-link" href="#">об аукционе</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Соцсети в виде списка -->
+    <ul class="footer__social-list">
+      <li class="footer__social-link">
+        <a href="#" target="_blank">
+          <img class="footer__social-icon" src="./images/yt.svg" alt="yt">
+        </a>
+      </li>
+      <li class="footer__social-link">
+        <a href="#" target="_blank">
+          <img class="footer__social-icon" src="./images/vk.svg" alt="vk">
+        </a>
+      </li>
+      <li class="footer__social-link">
+        <a href="#" target="_blank">
+          <img class="footer__social-icon" src="./images/pinterest.svg" alt="pinterest">
+        </a>
+      </li>
+    </ul>
+
+  </footer>
+
+</body>
+</html>
